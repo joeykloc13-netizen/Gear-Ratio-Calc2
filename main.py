@@ -9,8 +9,8 @@ set_site_information(
     author = "Joey Kloc",
     description = "Gear Ratio Calculator for students",
     sources=["My Teachers and my TA's & Claude"],
-    planning= ["Design.pdf", "Problem.pdf", "Feedback.pdf", "Update.pdf"],    
-    links=["https://github.com/jkloc-spec/Gear-Ratio-Calculator.git"],
+    planning= ["Design.pdf", "Problem.pdf", "Feedback.pdf"],    
+    links=["https://github.com/joeykloc13-netizen/Gear-Ratio-Calc2.git"],
 )
 hide_debug_information()
 set_website_framed(False)
